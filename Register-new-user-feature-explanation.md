@@ -15,6 +15,8 @@ To add new users like new bill counter person, store room person, should have th
 The admin is initial user created using database :). His role is to add managers - he has all the functionality of managers as well.
 
 ### Misc
-Managers can add more managers into the system as well. But currently i am thinking of a way of how the permissions can be revoked and by whom. I am thinking only the manager who created the user can make changes to the user details like role, etc.. Admins can change anything to anything(as usual).
+Managers can add more managers into the system as well. But currently i am thinking of a way of how the permissions can be revoked, updated, etc. and by whom. I am thinking only the manager who created the user can make changes to the user details like role, etc.. This would lead to managers having a lot of users under her/him whom he can view and update details. And this tree will have admin at the top of all the managers. But if managers create managers, then this tree gets more height-er than 2 which leads to more complexity. Great! 
+
+But of course, I guess, Admins can change anything to anything(as usual).
 
 Wow, I like this complexity and I am still trying to figure this out to a cleaner solution. This situation is similar to a lot of things that I have seen in many real time systems. :)
