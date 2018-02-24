@@ -28,16 +28,16 @@ And another challenging aspect is about people leaving the organisation. The int
 
 
 A manager can create users into the system, that user can even be another manager, and it gives him the power to control their role. The manager's manager can also control the roles of people under his managers so that things are not just struck at one manager level. -- this is a running document still needs updation.
-* `+---------------+-----------------------------------------------------------------------+`
-* `|      Role     |                              Permissions                              |`
-* `+               +-----------------------------------------------------------------------+`
-* `|               | Generate bill | Add/update | Add new user     | Request to change     |`
-* `|               |               |  products  | / modify current |  manager of those     |`
-* `|               |               |            |  user role       |  under his management |`
-* `+---------------+---------------+------------+------------------+-----------------------+`
-* `| Bill counter  |      Yes      |     No     |        No        |           No          |`
-* `+---------------+---------------+------------+------------------+-----------------------+`
-* `| Store manager |       No      |     Yes    |        No        |           No          |`
-* `+---------------+---------------+------------+------------------+-----------------------+`
-* `| Manager       |      Yes      |     Yes    |        Yes       |          Yes          |`
-* `+---------------+---------------+------------+------------------+-----------------------+`
+ 1. `+---------------+-----------------------------------------------------------------------+`
+1.  `|      Role     |                              Permissions                              |`
+1.  `+               +-----------------------------------------------------------------------+`
+1.  `|               | Generate bill | Add/update | Add new user     | Request to change     |`
+1.  `|               |               |  products  | / modify current |  manager of those     |`
+1.  `|               |               |            |  user role       |  under his management |`
+1.  `+---------------+---------------+------------+------------------+-----------------------+`
+1.  `| Bill counter  |      Yes      |     No     |        No        |           No          |`
+1.  `+---------------+---------------+------------+------------------+-----------------------+`
+1.  `| Store manager |       No      |     Yes    |        No        |           No          |`
+1.  `+---------------+---------------+------------+------------------+-----------------------+`
+1.  `| Manager       |      Yes      |     Yes    |        Yes       |          Yes          |`
+1.  `+---------------+---------------+------------+------------------+-----------------------+`
