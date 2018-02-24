@@ -39,3 +39,11 @@ A manager can create users into the system, that user can even be another manage
 1. `+---------------+---------------+---------------------+---------------------------------------+---------------------------------------------------------+`
 1. `| Manager       |      Yes      |         Yes         |                  Yes                  |                           Yes                           |`
 1. `+---------------+---------------+---------------------+---------------------------------------+---------------------------------------------------------+`
+
+## Ok guys - we are gonna go do
+Ok, I was thinking about this complexity keeps on growing atleast to some extent that it is not completely clearly satisfying. I am going to start developing now, but the strategy is to produce a working software first covering some features. 
+So I am going to take up the condition of a small shop starting now. So I will just not worry about so much of permission and all roles. Will just enable one role i.e manager who the admin user will create initially, and the manager can create other manager too but cant do any other thing other than creation for now. 
+
+Then develop important features like adding product, updating product, view product.. etc to set the system ready for sales. Then, I can develop the generating bill feature. :)
+
+Then I can worry about other things like roles. For now I am thinking that I should just have a column in database only called roles, and any user added now should be abstractly added as manager so that is easy and expandable in future. Even for user creating I should have a field company which should bear a default name for now and when the company grows I can use this in the future to create branches. Yes branch would be a wonderful term than company. :)
