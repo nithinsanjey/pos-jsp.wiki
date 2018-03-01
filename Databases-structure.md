@@ -1,0 +1,16 @@
+A lot of things changed from the past. I have got a new hard-disk and hence a new Operating System. Ubuntu 16.04 - Completely happy doing some code in completely open source stuff.
+
+The one thing I learned is that ubuntu's mysql is case sensitive while windows is case insensitive.
+
+User login details needed. To start with
+USER_DETAILS
+USERNAME - since we only get first name and last name from user we should maybe generate username for the user - I will develop a feature for this maybe. This is out of scope now.
+PASSWORD - good(for self motivation) - for storing password this girl suggests this [method](http://www.vertabelo.com/blog/technical-articles/how-to-store-authentication-data-in-a-database-part-1) - she also suggests a schema which seems good. I too was wondering whether I should just use a table for user login details and another for user details. Really turns out to be good!
+FIRST_NAME
+LAST_NAME
+GENDER
+DOB
+USER_ADDED_BY - the admin/manager who added this user to the system
+ROLE - default - manager
+BRANCH - default - home
+BRAND - default - home
