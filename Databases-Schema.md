@@ -3,11 +3,17 @@ A lot of things changed from the past. I have got a new hard-disk and hence a ne
 The one thing I learned is that ubuntu's mysql is case sensitive while windows is case insensitive.
 
 User login details needed. To start with
-Table name - USER_DETAILS
+Table name - USER_ACCOUNT
+
+USER_ID - this needs to be the primary key as she says because indexing username, which is a varchar, is inefficient. And also [she](http://www.vertabelo.com/blog/technical-articles/how-to-store-authentication-data-in-a-database-part-1) says like (If you used the user name as primary key, and later decided to make the user name modifiable, you’d have to update all references to the table.) which seems valid to me. Thank you Agnieszka.
 
 USERNAME - (just unique - not primary key) since we only get first name and last name from user we should maybe generate username for the user - I will develop a feature for this maybe. This is out of scope now.
 
 PASSWORD - good(for self motivation) - for storing password this girl suggests this [method](http://www.vertabelo.com/blog/technical-articles/how-to-store-authentication-data-in-a-database-part-1) - she also suggests a schema which seems good. I too was wondering whether I should just use a table for user login details and another for user details. Really turns out to be good!
+
+PASSWORD_SALT
+
+PASSWORD_HASH_ALGORITHM
 
 FIRST_NAME
 
@@ -24,5 +30,3 @@ ROLE - default - manager
 BRANCH - default - home
 
 BRAND - default - home
-
-USER_ID - this needs to be the primary key as she says because indexing username, which is a varchar, is inefficient. And also she says like (If you used the user name as primary key, and later decided to make the user name modifiable, you’d have to update all references to the table.) which seems valid to me. Thank you Agnieszka.
