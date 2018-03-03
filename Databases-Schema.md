@@ -51,3 +51,16 @@ Finally the database is created with the following structure,
 1. `| BRAND                   | varchar(100) | YES  |     | NULL    |       |`
 1. `+-------------------------+--------------+------+-----+---------+-------+`
 1. `13 rows in set (0.00 sec)`
+
+And another table created for product details
+
+1. `mysql> DESCRIBE PRODUCT_DETAIL;`
+1. `+--------------+--------------+------+-----+---------+-------+`
+1. `| Field        | Type         | Null | Key | Default | Extra |`
+1. `+--------------+--------------+------+-----+---------+-------+`
+1. `| PRODUCT_ID   | int(11)      | NO   | PRI | NULL    |       |`
+1. `| PRODUCT_NAME | varchar(100) | NO   | UNI | NULL    |       |`
+1. `| QUANTITY     | int(11)      | YES  |     | NULL    |       |`
+1. `| RATE         | float        | YES  |     | NULL    |       |`
+1. `+--------------+--------------+------+-----+---------+-------+`
+1. `4 rows in set (0.00 sec)`
