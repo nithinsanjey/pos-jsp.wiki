@@ -30,3 +30,24 @@ ROLE - default - manager
 BRANCH - default - home
 
 BRAND - default - home
+
+Finally the database is created with the following structure,
+1. `mysql> DESCRIBE USER_ACCOUNT;`
+1. `+-------------------------+--------------+------+-----+---------+-------+`
+1. `| Field                   | Type         | Null | Key | Default | Extra |`
+1. `+-------------------------+--------------+------+-----+---------+-------+`
+1. `| USER_ID                 | int(11)      | NO   | PRI | NULL    |       |`
+1. `| USERNAME                | int(11)      | YES  | UNI | NULL    |       |`
+1. `| PASSWORD                | varchar(200) | YES  |     | NULL    |       |`
+1. `| PASSWORD_SALT           | varchar(50)  | YES  |     | NULL    |       |`
+1. `| PASSWORD_HASH_ALGORITHM | varchar(50)  | YES  |     | NULL    |       |`
+1. `| FIRST_NAME              | varchar(100) | YES  |     | NULL    |       |`
+1. `| LAST_NAME               | varchar(100) | YES  |     | NULL    |       |`
+1. `| GENDER                  | varchar(10)  | YES  |     | NULL    |       |`
+1. `| DOB                     | date         | YES  |     | NULL    |       |`
+1. `| USER_ADDED_BY           | int(11)      | YES  |     | NULL    |       |`
+1. `| ROLE                    | varchar(20)  | YES  |     | NULL    |       |`
+1. `| BRANCH                  | varchar(100) | YES  |     | NULL    |       |`
+1. `| BRAND                   | varchar(100) | YES  |     | NULL    |       |`
+1. `+-------------------------+--------------+------+-----+---------+-------+`
+1. `13 rows in set (0.00 sec)`
