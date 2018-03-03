@@ -37,7 +37,7 @@ Finally the database is created with the following structure,
 1. `| Field                   | Type         | Null | Key | Default | Extra |`
 1. `+-------------------------+--------------+------+-----+---------+-------+`
 1. `| USER_ID                 | int(11)      | NO   | PRI | NULL    |       |`
-1. `| USERNAME                | int(11)      | YES  | UNI | NULL    |       |`
+1. `| USERNAME                | varchar(11)  | NO   | UNI | NULL    |       |`
 1. `| PASSWORD                | varchar(200) | YES  |     | NULL    |       |`
 1. `| PASSWORD_SALT           | varchar(50)  | YES  |     | NULL    |       |`
 1. `| PASSWORD_HASH_ALGORITHM | varchar(50)  | YES  |     | NULL    |       |`
