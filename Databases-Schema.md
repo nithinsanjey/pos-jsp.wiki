@@ -61,6 +61,6 @@ And another table created for product details
 1. `| PRODUCT_ID   | int(11)      | NO   | PRI | NULL    |       |`
 1. `| PRODUCT_NAME | varchar(100) | NO   | UNI | NULL    |       |`
 1. `| QUANTITY     | int(11)      | YES  |     | NULL    |       |`
-1. `| RATE         | float        | NO   |     | NULL    |       |`
+1. `| PRICE        | float        | NO   |     | NULL    |       |`
 1. `+--------------+--------------+------+-----+---------+-------+`
 1. `4 rows in set (0.00 sec)`
