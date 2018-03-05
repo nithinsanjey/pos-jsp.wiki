@@ -36,10 +36,10 @@ Finally the database is created with the following structure,
 1. `+-------------------------+--------------+------+-----+---------+-------+`
 1. `| Field                   | Type         | Null | Key | Default | Extra |`
 1. `+-------------------------+--------------+------+-----+---------+-------+`
-1. `| USER_ID                 | int(11)      | NO   | PRI | NULL    |       |`
-1. `| USERNAME                | varchar(11)  | NO   | UNI | NULL    |       |`
+1. `| USER_ID                 | int(11)      | NO   | PRI | NULL    |   auto_increment    |`
+1. `| USERNAME                | varchar(100) | NO   | UNI | NULL    |       |`
 1. `| PASSWORD                | varchar(200) | YES  |     | NULL    |       |`
-1. `| PASSWORD_SALT           | varchar(50)  | YES  |     | NULL    |       |`
+1. `| PASSWORD_SALT           | varchar(100) | YES  |     | NULL    |       |`
 1. `| PASSWORD_HASH_ALGORITHM | varchar(50)  | YES  |     | NULL    |       |`
 1. `| FIRST_NAME              | varchar(100) | YES  |     | NULL    |       |`
 1. `| LAST_NAME               | varchar(100) | YES  |     | NULL    |       |`
@@ -61,6 +61,6 @@ And another table created for product details
 1. `| PRODUCT_ID   | int(11)      | NO   | PRI | NULL    |       |`
 1. `| PRODUCT_NAME | varchar(100) | NO   | UNI | NULL    |       |`
 1. `| QUANTITY     | int(11)      | YES  |     | NULL    |       |`
-1. `| RATE         | float        | YES  |     | NULL    |       |`
+1. `| RATE         | float        | NO   |     | NULL    |       |`
 1. `+--------------+--------------+------+-----+---------+-------+`
 1. `4 rows in set (0.00 sec)`
